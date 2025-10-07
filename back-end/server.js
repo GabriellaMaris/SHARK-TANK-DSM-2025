@@ -8,7 +8,7 @@ const PORT = 3000;
 app.use(cors());
 app.use(express.json());
 
-// Definição de categorias
+
 const categorias = {
   pizza: { categoria: "catering.restaurant.pizza", palavra: null },
   chinesa: { categoria: "catering.restaurant", palavra: "chinese" },
@@ -21,7 +21,6 @@ app.get("/", (req, res) => {
   res.send("Servidor rodando!");
 });
 
-// Endpoint para buscar restaurantes
 app.get("/restaurantes", async (req, res) => {
   const { lat, lon, tipo } = req.query;
 
